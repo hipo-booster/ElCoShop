@@ -1,0 +1,16 @@
+name: Mostrar pom en feature
+
+on:
+  push:
+    branches:
+      - 'feature/**'
+
+jobs:
+  mostrar-pom:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout código
+        uses: actions/checkout@v4
+
+      - name: Visualizar pom.xml
+        run: cat pom.xml
